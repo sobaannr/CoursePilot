@@ -5,3 +5,7 @@ fastapi>=0.115,<1
 uvicorn>=0.30,<1
 numpy>=1.26,<3
 scipy>=1.13,<2
+# Offline OCR for scanned/photographed transcripts (optional at runtime: without it,
+# scans get a clear message and typed PDFs/CSV/text still work).
+rapidocr_onnxruntime>=1.3,<2
+pypdfium2>=4,<6

@@ -1,0 +1,2146 @@
+{
+ "name": "FAST-NUCES course codes",
+ "count": 428,
+ "courses": [
+  {
+   "code": "AF1001",
+   "title": "Fundamentals of Accounting",
+   "source": "fast_transcript"
+  },
+  {
+   "code": "AI2001",
+   "title": "Programming for AI",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI2002",
+   "title": "Artificial Intelligence",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI3001",
+   "title": "Knowledge Representation and Reasoning",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI3002",
+   "title": "Machine Learning",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI3003",
+   "title": "Artificial Neural Networks",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI3004",
+   "title": "Reinforcement Learning",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI3006",
+   "title": "Neural Learning",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI3007",
+   "title": "AI Engineering",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI4001",
+   "title": "Fundamentals of Natural Language Processing",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI4002",
+   "title": "Computer Vision",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI4003",
+   "title": "Applied Machine Learning",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI4004",
+   "title": "Game Theory and Its Application",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI4005",
+   "title": "Embedded Artificial Intelligence",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI4006",
+   "title": "Applied Recommender System",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI4007",
+   "title": "Applied Artificial Intelligence",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI4008",
+   "title": "Automated Reasoning and Decision Making",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI4009",
+   "title": "Generative AI",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI4010",
+   "title": "Applied DevOps",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI4011",
+   "title": "Quantum Machine Learning",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI4012",
+   "title": "Multiagent Systems",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI4013",
+   "title": "AI Product Development",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI4014",
+   "title": "AI in Healthcare",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI4015",
+   "title": "Agentic Artificial Intelligence",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI4017",
+   "title": "Responsible and Explainable AI",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI4018",
+   "title": "MLOps",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI4019",
+   "title": "Edge Computing and Intelligent Systems",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI4091",
+   "title": "Final Year Project - I",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI4092",
+   "title": "Final Year Project - II",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI5001",
+   "title": "Advanced Artificial Intelligence",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI5002",
+   "title": "Mathematical Foundations of AI",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI5003",
+   "title": "Advanced Machine Learning",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI5004",
+   "title": "Advanced Topics in Generative AI",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI5006",
+   "title": "Topics in Quantum Machine Learning",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI5007",
+   "title": "Advanced Responsible AI",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI5008",
+   "title": "Next-Generation AI for Healthcare",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI5009",
+   "title": "MLOps for Cloud-Native Applications",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI5010",
+   "title": "AI Governance and Risk Management",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI5011",
+   "title": "Quality Assurance of AI Models",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI5012",
+   "title": "Foundation of AI in Health Sciences",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI5091",
+   "title": "MS Thesis -I",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AI5092",
+   "title": "MS Thesis -II",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "AL2002",
+   "title": "Artificial Intelligence - Lab",
+   "source": "fast_transcript"
+  },
+  {
+   "code": "CL1000",
+   "title": "Introduction to ICT",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CL1002",
+   "title": "Programming Fundamentals - Lab",
+   "source": "fast_transcript"
+  },
+  {
+   "code": "CL1004",
+   "title": "Object Oriented Programming - Lab",
+   "source": "fast_transcript"
+  },
+  {
+   "code": "CL2001",
+   "title": "Data Structures - Lab",
+   "source": "fast_transcript"
+  },
+  {
+   "code": "CL2005",
+   "title": "Database Systems - Lab",
+   "source": "fast_transcript"
+  },
+  {
+   "code": "CL2006",
+   "title": "Operating Systems - Lab",
+   "source": "fast_transcript"
+  },
+  {
+   "code": "CL3001",
+   "title": "Computer Networks - Lab",
+   "source": "fast_transcript"
+  },
+  {
+   "code": "CS1001",
+   "title": "IT in Business",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS1002",
+   "title": "Programming Fundamentals",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS1003",
+   "title": "Computer Programming",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS1004",
+   "title": "Object Oriented Programming",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS1005",
+   "title": "Discrete Structures",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS1006",
+   "title": "Computer Science in Business Problems",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS1009",
+   "title": "Applications of Information Communication Technologies",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS1011",
+   "title": "Programming for Engineers",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS2001",
+   "title": "Data Structures",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS2002",
+   "title": "Data Structures and Algorithms",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS2003",
+   "title": "Data Structures and Business Applications",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS2004",
+   "title": "Fundamentals of Software Engineering",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS2005",
+   "title": "Database Systems",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS2006",
+   "title": "Operating Systems",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS2007",
+   "title": "Human Computer Interaction",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS2008",
+   "title": "Numerical Computing",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS2009",
+   "title": "Design and Analysis of Algorithms",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS2011",
+   "title": "Fundamentals of Databases",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS2016",
+   "title": "Programming for Business",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS2017",
+   "title": "Database Systems Management",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS2019",
+   "title": "Computing Internship",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS2021",
+   "title": "Object Oriented Data Structures",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS3001",
+   "title": "Computer Networks",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS3002",
+   "title": "Information Security",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS3003",
+   "title": "Management Information Systems",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS3004",
+   "title": "Software Design and Analysis",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS3005",
+   "title": "Theory of Automata",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS3006",
+   "title": "Parallel and Distributed Computing",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS3007",
+   "title": "Artificial Intelligence and Machine Learning",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS3008",
+   "title": "Mobile and Web Development",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS3009",
+   "title": "Software Engineering",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS3011",
+   "title": "Enterprise Information System",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS3012",
+   "title": "Fundamentals of Data Visualization",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS3013",
+   "title": "Computing Practicum",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS3014",
+   "title": "Applied Human Computer Interaction",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS3015",
+   "title": "Robotics Technology",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS3016",
+   "title": "Cyber Security Tools and Technologies",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS3017",
+   "title": "Enterprise Systems and Applications",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS3031",
+   "title": "Object Oriented Analysis and Design",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4001",
+   "title": "Professional Practices in IT",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4002",
+   "title": "Applied Programming",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4004",
+   "title": "Professional Issues in IT",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4031",
+   "title": "Compiler Construction",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4032",
+   "title": "Web Programming",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4033",
+   "title": "Data Warehousing",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4034",
+   "title": "E-Commerce",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4035",
+   "title": "Computer Graphics",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4036",
+   "title": "Software Testing",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4037",
+   "title": "Introduction to Cloud Computing",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4038",
+   "title": "Data Mining",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4039",
+   "title": "Software for Mobile Devices",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4040",
+   "title": "Remote Sensing and GIS",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4041",
+   "title": "Computer Modeling and Simulation",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4042",
+   "title": "Information Processing Techniques",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4043",
+   "title": "Advanced Programming",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4044",
+   "title": "Fundamentals of Software Project Management",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4045",
+   "title": "Deep Learning for Perception",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4046",
+   "title": "Game Design and Development",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4047",
+   "title": "Applied Natural Language Processing",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4048",
+   "title": "Data Science",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4049",
+   "title": "Blockchain and Crypto currency",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4050",
+   "title": "Information Systems Audit and Control",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4051",
+   "title": "Information Retrieval",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4052",
+   "title": "Algorithmic Trading",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4053",
+   "title": "Recommender Systems",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4055",
+   "title": "Digital Image Processing",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4056",
+   "title": "Simulation and Modeling",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4057",
+   "title": "Agile Software Project Management",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4058",
+   "title": "Data Warehousing and Data Mining",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4059",
+   "title": "Fundamentals of Computer Vision",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4061",
+   "title": "Ethical Hacking Concepts and Practices",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4062",
+   "title": "Business Analytics Techniques",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4063",
+   "title": "Natural Language Processing",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4064",
+   "title": "Advance Database Concepts",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4065",
+   "title": "Network Security",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4066",
+   "title": "Introduction to Bioinformatics",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4067",
+   "title": "DevOps",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4068",
+   "title": "Network Protocols and Standards",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4069",
+   "title": "Usability Engineering",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4070",
+   "title": "Web Technologies",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4071",
+   "title": "Enterprise Systems Development",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4072",
+   "title": "Topics in Computer Science",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4073",
+   "title": "Database Administration",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4074",
+   "title": "User Experience Engineering",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4075",
+   "title": "Cloud Computing",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4080",
+   "title": "Mining Massive Datasets",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4082",
+   "title": "Applied Evolutionary Computing",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4083",
+   "title": "Distributed Data Engineering",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4084",
+   "title": "Quantum Computing",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4085",
+   "title": "MLOps",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4086",
+   "title": "Environmental Data Science",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4087",
+   "title": "Advanced DBMS",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4088",
+   "title": "Digital Speech Processing",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4089",
+   "title": "Programming for Business Applications",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4090",
+   "title": "Machine Learning for Robotics",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4091",
+   "title": "Final Year Project - I",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4092",
+   "title": "Final Year Project - II",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4095",
+   "title": "Embedded Control of Robotics",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4100",
+   "title": "Fundamentals of Probabilistic Programming",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4101",
+   "title": "Unmanned Aerial Vehicle Applications and Processing",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4102",
+   "title": "Introduction to Knowledge Graphs and Linked Data",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4103",
+   "title": "Requirement Engineering for Software and Systems",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4104",
+   "title": "Applied Machine Learning",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4105",
+   "title": "Cloud Security",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4106",
+   "title": "Fundamentals of Autonomous Robots",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4107",
+   "title": "Unix System Programming",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4108",
+   "title": "Interactive Technologies",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4109",
+   "title": "Big Data Analytics",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4110",
+   "title": "High Performance Computing with GPUs",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4111",
+   "title": "Applied Machine Learning for Cyber Security",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4112",
+   "title": "Deep Learning",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4113",
+   "title": "Applied Probability in Computing",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4114",
+   "title": "Internet of Things",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4115",
+   "title": "Data Compression",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS4118",
+   "title": "Software Evolution and Reengineering",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5001",
+   "title": "Research Methodology",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5002",
+   "title": "Software Quality Assurance",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5003",
+   "title": "Software Process Management and Metrics",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5004",
+   "title": "Requirements Engineering",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5005",
+   "title": "Advanced Analysis of Algorithms",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5006",
+   "title": "Theory of Programming Languages",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5007",
+   "title": "Advanced Theory of Computations",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5008",
+   "title": "Advanced Parallel and Distributed Systems",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5009",
+   "title": "Advanced Operating Systems",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5010",
+   "title": "Applied Information Security",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5011",
+   "title": "Performance of Computer Networks",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5012",
+   "title": "Advanced Computer Networks",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5013",
+   "title": "Routing and Switching",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5014",
+   "title": "Network Management",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5015",
+   "title": "Software Project Management",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5016",
+   "title": "Software Defined Networks",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5017",
+   "title": "Formal Methods",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5018",
+   "title": "Advanced Quantum Computing",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5019",
+   "title": "Spatial Digital Twins",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5020",
+   "title": "Agentic AI",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5021",
+   "title": "Software Engineering Technologies",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5022",
+   "title": "Regulated Blockchain & Virtual Asset Systems Engineering",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5023",
+   "title": "Agile Project Management and Leadership",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5031",
+   "title": "Applied Computer Vision",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5032",
+   "title": "Parallel Processing",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5033",
+   "title": "Advanced Computer Vision",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5034",
+   "title": "Computational Intelligence",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5035",
+   "title": "Applied Image Processing",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5036",
+   "title": "Statistical Pattern Recognition and Learning",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5037",
+   "title": "Data Visualization",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5038",
+   "title": "Interaction Design",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5039",
+   "title": "Evolutionary Computations",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5040",
+   "title": "Information Retrieval and Text Mining",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5041",
+   "title": "Advanced Data Warehousing and Data Mining",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5042",
+   "title": "Advanced Network Security",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5047",
+   "title": "Software Processes and Quality Assurance",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5048",
+   "title": "Design Patterns",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5049",
+   "title": "Graph Algorithms",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5050",
+   "title": "Advanced Database Administration",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5051",
+   "title": "Malware Analysis and Detection",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5053",
+   "title": "Digital Image Processing",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5054",
+   "title": "Applied Software Testing",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5055",
+   "title": "Multiagent Systems",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5056",
+   "title": "Software Process Modeling",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5057",
+   "title": "Data Analysis",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5058",
+   "title": "Computer Speech Processing",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5060",
+   "title": "Data Structures and Business Applications",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5061",
+   "title": "Distributed Data Engineering Systems",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5062",
+   "title": "Data Mining and Analytics",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5063",
+   "title": "Applied Environment Data Science",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5091",
+   "title": "MS Thesis - I",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5092",
+   "title": "MS Thesis - II",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5101",
+   "title": "Cyber Security",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5103",
+   "title": "Advanced Medical Imaging",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5104",
+   "title": "Engineering Safety Critical Systems",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5106",
+   "title": "3D Modeling and Simulation in Bioinformatics",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5108",
+   "title": "Information Security Management",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5109",
+   "title": "Optical Networks",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5111",
+   "title": "Language in Text Mining",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5113",
+   "title": "Ethical Hacking",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5114",
+   "title": "Scientific Computing in Finance",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5115",
+   "title": "Social Network Analysis",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5116",
+   "title": "Bayesian Data Analysis",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5117",
+   "title": "Probabilistic Graphical Analysis",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5118",
+   "title": "Time Series Prediction",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5120",
+   "title": "Modeling and Simulation",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5121",
+   "title": "Tools and Techniques For Data Science",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5122",
+   "title": "Software Product Management",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5123",
+   "title": "Applications of Blockchain",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5124",
+   "title": "Nature-Inspired Iterative Algorithms",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5125",
+   "title": "Business Analytics",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5126",
+   "title": "Bioinformatics for Data Science",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5127",
+   "title": "Computational Genomics",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5128",
+   "title": "Network Science: Algorithms and Application",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5129",
+   "title": "Knowledge Engineering and Linked Data",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5130",
+   "title": "Securing the Internet of things",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5131",
+   "title": "Complex Network Analysis",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5132",
+   "title": "Spatial Analytics",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5133",
+   "title": "Wireless Sensor Networks",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5134",
+   "title": "Computational Thinking and Data Science using Python",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5137",
+   "title": "Deep Reinforcement Learning",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5139",
+   "title": "Database Management System",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5140",
+   "title": "Database Systems Design and Applications",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5142",
+   "title": "Open Source GIS",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5146",
+   "title": "Programming for Digital Health Application",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5147",
+   "title": "Foundation of Health Information Systems",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS5148",
+   "title": "Data Structures and Algorithms",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6001",
+   "title": "Advanced Topics in CS",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6002",
+   "title": "Advanced Readings",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6003",
+   "title": "Advanced Topics in Natural Language Processing",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6004",
+   "title": "Selected Topics in Cryptography",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6005",
+   "title": "Software Verification Tools and Techniques",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6007",
+   "title": "Medical Image Processing",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6008",
+   "title": "Mobile Ubiquitous Computing",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6010",
+   "title": "Advanced Parallel Processing",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6012",
+   "title": "Advanced Topics in Social Networks",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6013",
+   "title": "Recent Advances in Computer Networks",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6014",
+   "title": "Research Topics in Statistical and Mathematical Method",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6015",
+   "title": "Research in Software Defined Networks",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6016",
+   "title": "Research Topics in Cloud Computing",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6017",
+   "title": "Research Topics in Intelligent Game Agents",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6018",
+   "title": "Recent Advances in Deep Learning",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6019",
+   "title": "Advanced Reinforcement Learning",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6020",
+   "title": "Advanced Computational Intelligence",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6021",
+   "title": "Advanced Knowledge Engineering",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6022",
+   "title": "Advanced Topics in Software Testing",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6023",
+   "title": "Software Product Line Engineering",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6024",
+   "title": "Research Topics in Blockchain Applications",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6025",
+   "title": "Advanced Machine Learning",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6026",
+   "title": "Research Topics in Algorithms",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6033",
+   "title": "Statistical and Mathematical Methods for DS",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6034",
+   "title": "Rough Sets With Applications",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6036",
+   "title": "Adhoc and Sensor Networks",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6038",
+   "title": "Advance Topics in Software Quality Assurance",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6040",
+   "title": "Big Data",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6041",
+   "title": "Recent Advances in Agent-Based Modeling",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6042",
+   "title": "Advanced Data Mining and Analytics",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6043",
+   "title": "Advanced Topics in Internet of Things",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6044",
+   "title": "Research Topics in Time Series prediction",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6045",
+   "title": "Research Topics in Computer Speech Processing",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6046",
+   "title": "Advanced GIS",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6048",
+   "title": "Advanced Topics in Information Security",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6049",
+   "title": "Advanced Topics in Wireless Security",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6050",
+   "title": "Advance Topics in Responsible AI",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6051",
+   "title": "Recent Advances in Offensive Security",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6052",
+   "title": "Advanced Optical Networks",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6055",
+   "title": "Research Topics in Generative AI",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6056",
+   "title": "Advanced Topics in AI for Healthcare",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6057",
+   "title": "Research Topics in Information Theory and Coding",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6058",
+   "title": "Advanced Topic in Agentic AI",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6059",
+   "title": "Advanced ML Topics in Cyber Security",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6060",
+   "title": "Software Process Mining and Intelligence",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6061",
+   "title": "Advanced Theory of Programming Language",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6062",
+   "title": "Vision-Based AI Agent",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6063",
+   "title": "Quality Assurance of Generative AI Models",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6091",
+   "title": "PhD Thesis",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6100",
+   "title": "Analysis of Complex Networks",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CS6102",
+   "title": "Advanced Topics in Machine Learning Operations",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY2001",
+   "title": "Networks and Cyber Security -I",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY2002",
+   "title": "Digital Forensics",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY2003",
+   "title": "Number Theory and Cryptography",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY2004",
+   "title": "Cyber Security",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY3001",
+   "title": "Networks and Cyber Security -II",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY3002",
+   "title": "Vulnerability Assessment and Reverse Engineering",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY3003",
+   "title": "Information Assurance",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY3004",
+   "title": "Fundamentals of Malware Analysis",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY3008",
+   "title": "Cryptography and Network Security",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY3009",
+   "title": "Digital Forensic and Incident Response",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY4001",
+   "title": "Secure Software Design",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY4044",
+   "title": "Cryptography and Data Security",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY4045",
+   "title": "Blockchain and Crypto Currency",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY4046",
+   "title": "Ethical Hacking: Tools and Techniques",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY4047",
+   "title": "Applied Digital Forensics",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY4048",
+   "title": "Security Operations and Administration",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY4050",
+   "title": "Artificial Intelligence for Cyber Security",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY4051",
+   "title": "DevSecOps",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY4052",
+   "title": "Cloud Security",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY4053",
+   "title": "Cybersecurity for FinTech",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY4055",
+   "title": "Vulnerability Assessment and Reverse Engineering",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY4056",
+   "title": "Cloud and Application Security",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY4091",
+   "title": "Final Year Project - I",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY4092",
+   "title": "Final Year Project -II",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY5001",
+   "title": "Networks and Cyber Security",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY5002",
+   "title": "Machine Learning for Cyber Security",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY5003",
+   "title": "Securing Cloud Computing",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY5004",
+   "title": "Secure System Design",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY5005",
+   "title": "Applied Information Security",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY5006",
+   "title": "Advanced Network Security",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY5007",
+   "title": "Wireless Network Security",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY5008",
+   "title": "Offensive Security",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY5091",
+   "title": "MS Thesis - I",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY5092",
+   "title": "MS Thesis - II",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "CY6032",
+   "title": "Advanced Topic in Secure System Design",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "DS2001",
+   "title": "Introduction to Data Science",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "DS2002",
+   "title": "Big Data and Cloud Computing",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "DS2003",
+   "title": "Advanced Statistics",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "DS2004",
+   "title": "Fundamental of Big Data Analytics",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "DS3001",
+   "title": "Data Analysis and Visualization",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "DS3002",
+   "title": "Data Mining",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "DS3003",
+   "title": "Data Warehousing and Business Intelligence",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "DS3006",
+   "title": "Computational Statistics",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "DS4091",
+   "title": "Final Year Project - I",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "DS4092",
+   "title": "Final Year Project - II",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "DS5001",
+   "title": "Advanced Big Data Analytics",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "DS5002",
+   "title": "Data Science Tools and Techniques",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "DS5003",
+   "title": "Statistical and Mathematical Methods for DS",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "DS5004",
+   "title": "Machine Learning for Data Science",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "DS5005",
+   "title": "Distributed Data Processing",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "DS5006",
+   "title": "Deep Learning",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "DS5007",
+   "title": "Natural Language Processing",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "DS5091",
+   "title": "MS Thesis - I",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "DS5092",
+   "title": "MS Thesis - II",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "EE1005",
+   "title": "Digital Logic Design",
+   "source": "fast_transcript"
+  },
+  {
+   "code": "EE2003",
+   "title": "Computer Organization and Assembly Language",
+   "source": "fast_transcript"
+  },
+  {
+   "code": "EE3009",
+   "title": "Computer Architecture",
+   "source": "fast_transcript"
+  },
+  {
+   "code": "EL1005",
+   "title": "Digital Logic Design - Lab",
+   "source": "fast_transcript"
+  },
+  {
+   "code": "EL2003",
+   "title": "Computer Organization and Assembly Language - Lab",
+   "source": "fast_transcript"
+  },
+  {
+   "code": "MT1003",
+   "title": "Calculus and Analytical Geometry",
+   "source": "fast_transcript"
+  },
+  {
+   "code": "MT1004",
+   "title": "Linear Algebra",
+   "source": "fast_transcript"
+  },
+  {
+   "code": "MT1008",
+   "title": "Multivariable Calculus",
+   "source": "fast_transcript"
+  },
+  {
+   "code": "MT2005",
+   "title": "Probability and Statistics",
+   "source": "fast_transcript"
+  },
+  {
+   "code": "MT3001",
+   "title": "Graph Theory",
+   "source": "fast_transcript"
+  },
+  {
+   "code": "NS1001",
+   "title": "Applied Physics",
+   "source": "fast_transcript"
+  },
+  {
+   "code": "SE1001",
+   "title": "Introduction to Software Engineering",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE2001",
+   "title": "Software Requirement Engineering",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE2002",
+   "title": "Software Design and Architecture",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE3001",
+   "title": "Software Construction and Development",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE3002",
+   "title": "Software Quality Engineering",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE3003",
+   "title": "Web Engineering",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE4001",
+   "title": "Software Re-Engineering",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE4002",
+   "title": "Fundamentals of Software Project Management",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE4004",
+   "title": "System Integration and Architecture",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE4005",
+   "title": "Secure Software Design",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE4006",
+   "title": "Data Warehousing Tools and Techniques",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE4008",
+   "title": "Programming for Mobile Devices",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE4009",
+   "title": "Process Mining and Simulation",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE4010",
+   "title": "Digital Transformation: Tools and Techniques",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE4012",
+   "title": "Next Generation Communication Networks",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE4013",
+   "title": "Secure Software Development",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE4031",
+   "title": "Design Defects and Restructuring",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE4032",
+   "title": "Business Process Engineering",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE4033",
+   "title": "Formal Methods in Software Engineering",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE4034",
+   "title": "Software Refactoring",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE4091",
+   "title": "Final Year Project - I",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE4092",
+   "title": "Final Year Project - II",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE4093",
+   "title": "Software Engineering Economics",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE4094",
+   "title": "Software Testing",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE4095",
+   "title": "Social Network: Theory and Practice",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE4096",
+   "title": "Data Science for Software Engineers",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE5001",
+   "title": "Advanced Software Requirements Engineering",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE5002",
+   "title": "Advanced Quality Assurance",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE5003",
+   "title": "Advanced Software Architecture",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE5004",
+   "title": "Search-based Software Engineering",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE5005",
+   "title": "Software Fault Tolerance",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE5006",
+   "title": "Model Based Testing",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE5007",
+   "title": "Responsible Design",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE5008",
+   "title": "Engineering AI Based Software",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE5031",
+   "title": "Advanced Software Engineering",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE5032",
+   "title": "Empirical Software Engineering",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE5033",
+   "title": "Program Analysis using Formal Methods",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE5091",
+   "title": "MS Thesis -I",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE5092",
+   "title": "MS Thesis -II",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE5093",
+   "title": "Software Engineering in Industrial Automation",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE6001",
+   "title": "Advanced Topics in Requirements Engineering",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE6002",
+   "title": "Advanced Empirical Software Engineering",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE6003",
+   "title": "Aspect Oriented Software Engineering",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE6004",
+   "title": "Software Metrics and Process",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE6005",
+   "title": "Safety and Security Risk Management",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE6006",
+   "title": "Research Methodology",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE6031",
+   "title": "Research Topics in Software Engineering",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE6033",
+   "title": "Advance Software Project Management",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SE6055",
+   "title": "Advanced Topics in Software Architecture",
+   "source": "catalogue_toc"
+  },
+  {
+   "code": "SL1012",
+   "title": "Functional English - Lab",
+   "source": "fast_transcript"
+  },
+  {
+   "code": "SL1014",
+   "title": "Expository Writing - Lab",
+   "source": "fast_transcript"
+  },
+  {
+   "code": "SS1007",
+   "title": "Islamic Studies/Ethics",
+   "source": "fast_transcript"
+  },
+  {
+   "code": "SS1012",
+   "title": "Functional English",
+   "source": "fast_transcript"
+  },
+  {
+   "code": "SS1013",
+   "title": "Ideology and Constitution of Pakistan",
+   "source": "fast_transcript"
+  },
+  {
+   "code": "SS1014",
+   "title": "Expository Writing",
+   "source": "fast_transcript"
+  },
+  {
+   "code": "SS1018",
+   "title": "Understanding Holy Quran",
+   "source": "fast_transcript"
+  },
+  {
+   "code": "SS1019",
+   "title": "Understanding Sirat-Un-Nabi (PBUH)",
+   "source": "fast_transcript"
+  },
+  {
+   "code": "SS2012",
+   "title": "Technical and Business Writing",
+   "source": "fast_transcript"
+  },
+  {
+   "code": "SS2018",
+   "title": "Sociology",
+   "source": "fast_transcript"
+  },
+  {
+   "code": "SS2043",
+   "title": "Civics and Community Engagement",
+   "source": "fast_transcript"
+  }
+ ]
+}
